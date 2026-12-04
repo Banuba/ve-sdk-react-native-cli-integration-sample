@@ -28,7 +28,7 @@ target 'vesdkreactnativecliintegrationsample' do
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
 
-    sdk_version = '1.55.0'
+    sdk_version = '1.55.2'
 
     pod 'BanubaVideoEditorSDK', sdk_version
     pod 'BanubaSDKSimple', sdk_version
